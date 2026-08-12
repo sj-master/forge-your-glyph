@@ -1,0 +1,63 @@
+{
+  "name": "StyleBundle",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Gaming",
+        "Luxury",
+        "Gothic",
+        "Cute",
+        "Cyberpunk",
+        "Minimal",
+        "Professional",
+        "Retro",
+        "Anime"
+      ]
+    },
+    "price": {
+      "type": "number",
+      "default": 0
+    },
+    "style_count": {
+      "type": "number",
+      "default": 0
+    },
+    "preview_text": {
+      "type": "string"
+    },
+    "styles": {
+      "type": "string"
+    },
+    "creator_name": {
+      "type": "string"
+    },
+    "creator_id": {
+      "type": "string"
+    },
+    "downloads": {
+      "type": "number",
+      "default": 0
+    },
+    "rating": {
+      "type": "number",
+      "default": 5
+    },
+    "is_featured": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "title",
+    "category",
+    "price"
+  ]
+}

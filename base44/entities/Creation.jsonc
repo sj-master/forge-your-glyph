@@ -1,0 +1,37 @@
+{
+  "name": "Creation",
+  "type": "object",
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "fancy_text",
+        "username",
+        "bio",
+        "symbol_art",
+        "translation"
+      ]
+    },
+    "input_text": {
+      "type": "string"
+    },
+    "output_text": {
+      "type": "string"
+    },
+    "style": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string"
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "type",
+    "input_text",
+    "output_text"
+  ]
+}

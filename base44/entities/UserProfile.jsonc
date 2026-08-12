@@ -1,0 +1,34 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "buyer_email": {
+      "type": "string"
+    },
+    "subscription_tier": {
+      "type": "string",
+      "enum": [
+        "free",
+        "creator",
+        "pro",
+        "business"
+      ],
+      "default": "free"
+    },
+    "generations_used": {
+      "type": "number",
+      "default": 0
+    },
+    "generations_limit": {
+      "type": "number",
+      "default": 20
+    },
+    "billing_cycle_start": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": [
+    "subscription_tier"
+  ]
+}
